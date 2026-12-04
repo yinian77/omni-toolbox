@@ -8,5 +8,6 @@
 pub mod bluetooth;
 pub mod crypto;
 pub mod generator;
+pub mod network;
 pub mod serial;
 pub mod system;

@@ -29,6 +29,7 @@ pub fn run() {
             commands::bluetooth::stop_bluetooth_scan,
             commands::crypto::hash_text,
             commands::generator::generate_uuids,
+            commands::network::scan_lan_devices,
             commands::serial::close_serial,
             commands::serial::list_serial_ports,
             commands::serial::open_serial,
